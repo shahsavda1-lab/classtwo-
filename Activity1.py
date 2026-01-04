@@ -1,0 +1,5 @@
+print('Hello World')
+print(5)
+print('Savda \n')
+print('hello',9)
+print('welcome to ',end='Savda')
